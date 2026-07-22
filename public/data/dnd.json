@@ -1,0 +1,1460 @@
+[
+  {
+    "id": "gidnd-001",
+    "imageRef": "gidnd-001_gi000_f01.png",
+    "label": "Lower esophageal sphincter",
+    "category": "Physiology & Mechanisms",
+    "brick": "Benign Esophageal Disorders",
+    "order": 10,
+    "explanation": "The image depicts the lower esophageal sphincter, a specialized thickening of circular smooth muscle at the GE junction that maintains resting tone to block retrograde movement of gastric contents; its failure underlies GERD."
+  },
+  {
+    "id": "gidnd-002",
+    "imageRef": "gidnd-002_gi000_f02.png",
+    "label": "Diaphragmatic crura",
+    "category": "Gross Anatomy",
+    "brick": "Benign Esophageal Disorders",
+    "order": 10,
+    "explanation": "The crura of the diaphragm surround the esophagus at the hiatus and act as an external ('extrinsic') sphincter, compressing the esophagus especially during inspiration when intra-abdominal pressure rises."
+  },
+  {
+    "id": "gidnd-003",
+    "imageRef": "gidnd-003_gi000_f04.png",
+    "label": "Paraesophageal hernia",
+    "category": "Pathology",
+    "brick": "Benign Esophageal Disorders",
+    "order": 10,
+    "explanation": "In a paraesophageal hiatal hernia the GE junction stays intra-abdominal so reflux is uncommon, but the herniated fundus can twist, producing gastric volvulus with compromised blood flow and necrosis."
+  },
+  {
+    "id": "gidnd-004",
+    "imageRef": "gidnd-004_gi000_f05.png",
+    "label": "Reflux esophagitis",
+    "category": "Lab & Diagnostics",
+    "brick": "Benign Esophageal Disorders",
+    "order": 10,
+    "explanation": "Reflux esophagitis, seen here as linear erosions of the distal esophageal mucosa, is the most common complication of prolonged GERD, resulting from direct acid injury."
+  },
+  {
+    "id": "gidnd-005",
+    "imageRef": "gidnd-005_gi000_f06.png",
+    "label": "Reflux esophagitis",
+    "category": "Histology & Cell Biology",
+    "brick": "Benign Esophageal Disorders",
+    "order": 10,
+    "explanation": "The normal esophagus is lined by stratified squamous nonkeratinized epithelium; reflux esophagitis produces basal cell hyperplasia, papillary elongation, and intraepithelial inflammation within this epithelium."
+  },
+  {
+    "id": "gidnd-006",
+    "imageRef": "gidnd-006_gi000_f08.png",
+    "label": "Barrett esophagus",
+    "category": "Lab & Diagnostics",
+    "brick": "Benign Esophageal Disorders",
+    "order": 10,
+    "explanation": "Barrett esophagus appears endoscopically as salmon-colored columnar mucosa extending above the GE junction, reflecting intestinal metaplasia driven by chronic acid reflux."
+  },
+  {
+    "id": "gidnd-007",
+    "imageRef": "gidnd-007_gi000_f09.png",
+    "label": "Parietal cell",
+    "category": "Pharmacology",
+    "brick": "Benign Esophageal Disorders",
+    "order": 10,
+    "explanation": "Proton pump inhibitors irreversibly block the apical H+/K+ ATPase; long-term acid suppression impairs release and absorption of vitamin B12 (and raises osteoporosis risk)."
+  },
+  {
+    "id": "gidnd-008",
+    "imageRef": "gidnd-008_gi000_f12.png",
+    "label": "Eosinophilic esophagitis",
+    "category": "Lab & Diagnostics",
+    "brick": "Benign Esophageal Disorders",
+    "order": 10,
+    "explanation": "Concentric rings ('trachealization'), along with furrows and white exudates, are the most characteristic endoscopic finding of eosinophilic esophagitis."
+  },
+  {
+    "id": "gidnd-009",
+    "imageRef": "gidnd-009_gi000_f13.png",
+    "label": "Candida esophagitis",
+    "category": "Lab & Diagnostics",
+    "brick": "Benign Esophageal Disorders",
+    "order": 10,
+    "explanation": "Candida esophagitis presents with adherent white/yellow plaques; brushing reveals yeast and pseudohyphae. It is the most common infectious esophagitis in immunocompromised patients."
+  },
+  {
+    "id": "gidnd-010",
+    "imageRef": "gidnd-010_gi000_f17.png",
+    "label": "Zenker diverticulum",
+    "category": "Gross Anatomy",
+    "brick": "Benign Esophageal Disorders",
+    "order": 10,
+    "explanation": "A Zenker diverticulum is a false (pulsion) diverticulum herniating through Killian triangle, between the thyropharyngeus and cricopharyngeus fibers, due to impaired upper esophageal sphincter relaxation."
+  },
+  {
+    "id": "gidnd-011",
+    "imageRef": "gidnd-011_gi000_f18.png",
+    "label": "Mallory-Weiss tear",
+    "category": "Pathology",
+    "brick": "Benign Esophageal Disorders",
+    "order": 10,
+    "explanation": "A Mallory-Weiss tear is a longitudinal laceration limited to the mucosa (and submucosa) at the GE junction from a sudden rise in intragastric pressure; it usually resolves with supportive care."
+  },
+  {
+    "id": "gidnd-012",
+    "imageRef": "gidnd-012_gi000_f19.png",
+    "label": "Boerhaave syndrome",
+    "category": "Pathology",
+    "brick": "Benign Esophageal Disorders",
+    "order": 10,
+    "explanation": "Boerhaave syndrome is a spontaneous full-thickness (transmural) rupture of the esophagus from forceful vomiting, allowing leakage into the mediastinum and causing mediastinitis; it is a surgical emergency."
+  },
+  {
+    "id": "gidnd-013",
+    "imageRef": "gidnd-013_gi001_f01.png",
+    "label": "Gastric mucosal barrier",
+    "category": "Physiology & Mechanisms",
+    "brick": "Peptic Ulcer Disease and Gastritis",
+    "order": 11,
+    "explanation": "Surface epithelial cells secrete bicarbonate into the adherent mucus gel, creating a steep pH gradient (about 2 in the lumen to about 7 at the cell surface). Prostaglandins stimulate this mucus and bicarbonate secretion, forming the protective mucosal barrier."
+  },
+  {
+    "id": "gidnd-014",
+    "imageRef": "gidnd-014_gi001_f02.png",
+    "label": "Helicobacter pylori",
+    "category": "Histology & Cell Biology",
+    "brick": "Peptic Ulcer Disease and Gastritis",
+    "order": 11,
+    "explanation": "Helicobacter pylori is a gram-negative, curved (seagull-shaped) rod that colonizes the mucus layer over gastric epithelium. It produces urease to survive gastric acid and causes chronic gastritis, peptic ulcers, gastric cancer, and MALT lymphoma."
+  },
+  {
+    "id": "gidnd-015",
+    "imageRef": "gidnd-015_gi001_f04.png",
+    "label": "Gastrinoma triangle",
+    "category": "Gross Anatomy",
+    "brick": "Peptic Ulcer Disease and Gastritis",
+    "order": 11,
+    "explanation": "About 90% of gastrinomas arise within this triangle, most often in the duodenum or head of the pancreas. Excess gastrin drives acid hypersecretion and the refractory ulcers of Zollinger-Ellison syndrome."
+  },
+  {
+    "id": "gidnd-016",
+    "imageRef": "gidnd-016_gi001_f06.png",
+    "label": "Duodenal ulcer",
+    "category": "Lab & Diagnostics",
+    "brick": "Peptic Ulcer Disease and Gastritis",
+    "order": 11,
+    "explanation": "Helicobacter pylori and NSAID use are the two most common causes of peptic ulcers, and duodenal ulcers are especially associated with H. pylori. Bleeding is the most common complication of peptic ulcer disease."
+  },
+  {
+    "id": "gidnd-017",
+    "imageRef": "gidnd-017_gi001_f07.png",
+    "label": "Acute gastritis",
+    "category": "Lab & Diagnostics",
+    "brick": "Peptic Ulcer Disease and Gastritis",
+    "order": 11,
+    "explanation": "Erythema (redness) of the gastric mucosa, superficial erosions, and loss of rugal folds are typical endoscopic findings of gastritis, reflecting mucosal inflammation and injury."
+  },
+  {
+    "id": "gidnd-018",
+    "imageRef": "gidnd-018_gi001_f08.png",
+    "label": "Rapid urease test",
+    "category": "Lab & Diagnostics",
+    "brick": "Peptic Ulcer Disease and Gastritis",
+    "order": 11,
+    "explanation": "Helicobacter pylori urease splits urea into ammonia and carbon dioxide. The ammonia raises the local pH, converting the phenol-red indicator from yellow to pink, which is read as a positive rapid urease (CLO) test."
+  },
+  {
+    "id": "gidnd-019",
+    "imageRef": "gidnd-019_gi001_f10.png",
+    "label": "Pneumoperitoneum",
+    "category": "Lab & Diagnostics",
+    "brick": "Peptic Ulcer Disease and Gastritis",
+    "order": 11,
+    "explanation": "A perforated ulcer allows gas to escape into the peritoneal cavity. An upright chest x-ray shows free air beneath the diaphragm in about 85% of cases, and CT is more sensitive for detecting small amounts of free air."
+  },
+  {
+    "id": "gidnd-020",
+    "imageRef": "gidnd-020_gi002_f03.png",
+    "label": "Neck CT",
+    "category": "Lab & Diagnostics",
+    "brick": "Oral, Salivary Gland, and Esophageal Neoplasms",
+    "order": 12,
+    "explanation": "CT of the neck and chest with contrast is used to stage head and neck cancer by defining the primary tumor extent and nodal/metastatic spread; a definitive diagnosis still requires tissue sampling."
+  },
+  {
+    "id": "gidnd-021",
+    "imageRef": "gidnd-021_gi002_f05.png",
+    "label": "Pleomorphic adenoma",
+    "category": "Histology & Cell Biology",
+    "brick": "Oral, Salivary Gland, and Esophageal Neoplasms",
+    "order": 12,
+    "explanation": "Pleomorphic adenoma shows epithelial and myoepithelial cells embedded in a chondromyxoid matrix. This mixed pattern distinguishes it from Warthin tumor (lymphoid stroma) and mucoepidermoid carcinoma (mucous cells)."
+  },
+  {
+    "id": "gidnd-022",
+    "imageRef": "gidnd-022_gi002_f06.png",
+    "label": "Warthin tumor",
+    "category": "Histology & Cell Biology",
+    "brick": "Oral, Salivary Gland, and Esophageal Neoplasms",
+    "order": 12,
+    "explanation": "A bilayered oncocytic epithelium over lymphoid stroma with germinal centers is diagnostic of Warthin tumor. It arises almost exclusively in the parotid gland and is strongly linked to smoking."
+  },
+  {
+    "id": "gidnd-023",
+    "imageRef": "gidnd-023_gi003_f01.png",
+    "label": "Gastric polyp",
+    "category": "Pathology",
+    "brick": "Gastric Neoplasms",
+    "order": 13,
+    "explanation": "These are hyperplastic gastric polyps, the most common gastric polyp. They arise from overactive/uncontrolled foveolar proliferation driven by chronic inflammation, classically chronic H. pylori gastritis, and are usually benign."
+  },
+  {
+    "id": "gidnd-024",
+    "imageRef": "gidnd-024_gi003_f02.png",
+    "label": "Gastric adenoma",
+    "category": "Pathology",
+    "brick": "Gastric Neoplasms",
+    "order": 13,
+    "explanation": "This is a gastric adenoma. Unlike hyperplastic polyps, adenomas are dysplastic by definition and are a recognized precursor to intestinal-type gastric adenocarcinoma; larger, flatter lesions carry the greatest risk."
+  },
+  {
+    "id": "gidnd-025",
+    "imageRef": "gidnd-025_gi003_f10.png",
+    "label": "GIST",
+    "category": "Lab & Diagnostics",
+    "brick": "Gastric Neoplasms",
+    "order": 13,
+    "explanation": "A submucosal, well-circumscribed gastric mass is typical of a gastrointestinal stromal tumor (GIST), which arises from the interstitial cells of Cajal, most often via activating KIT (or PDGFRA) mutations."
+  },
+  {
+    "id": "gidnd-026",
+    "imageRef": "gidnd-026_gi004_f02.png",
+    "label": "Liver segments",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Liver, Biliary System, and Pancreas",
+    "order": 14,
+    "explanation": "The eight numbered functional units defined by independent portal inflow and hepatic venous outflow are the Couinaud segments, the basis for anatomic liver resection. Morphological lobes are surface-based; portal lobules and acini are microscopic units."
+  },
+  {
+    "id": "gidnd-027",
+    "imageRef": "gidnd-027_gi004_f05.png",
+    "label": "Falciform ligament",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Liver, Biliary System, and Pancreas",
+    "order": 14,
+    "explanation": "The ligamentum teres in the free edge of the falciform ligament is the obliterated left umbilical vein. The ductus venosus becomes the ligamentum venosum; the ductus arteriosus becomes the ligamentum arteriosum."
+  },
+  {
+    "id": "gidnd-028",
+    "imageRef": "gidnd-028_gi004_f09.png",
+    "label": "Portal venous system",
+    "category": "Physiology & Mechanisms",
+    "brick": "Anatomy of the Liver, Biliary System, and Pancreas",
+    "order": 14,
+    "explanation": "The superior mesenteric and splenic veins unite to form the portal vein; obstructing it raises pressure throughout the portal system (portal hypertension), causing varices and ascites. Budd-Chiari results from hepatic venous outflow obstruction, a different vessel."
+  },
+  {
+    "id": "gidnd-029",
+    "imageRef": "gidnd-029_gi004_f11.png",
+    "label": "Liver innervation",
+    "category": "Physiology & Mechanisms",
+    "brick": "Anatomy of the Liver, Biliary System, and Pancreas",
+    "order": 14,
+    "explanation": "Vagal (parasympathetic, rest-and-digest) stimulation favors gallbladder emptying and bile secretion to aid digestion. Sympathetic activity is more associated with mobilizing glucose and reducing digestive secretion."
+  },
+  {
+    "id": "gidnd-030",
+    "imageRef": "gidnd-030_gi004_f12.png",
+    "label": "Referred pain",
+    "category": "Physiology & Mechanisms",
+    "brick": "Anatomy of the Liver, Biliary System, and Pancreas",
+    "order": 14,
+    "explanation": "The phrenic nerve (C3-C5) supplies the diaphragm, and its spinal levels also receive somatic sensation from the shoulder (supraclavicular region), so diaphragmatic irritation refers pain to the shoulder. Visceral foregut pain instead localizes to the epigastrium via splanchnic nerves."
+  },
+  {
+    "id": "gidnd-031",
+    "imageRef": "gidnd-031_gi004_f21.png",
+    "label": "Whipple procedure",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Liver, Biliary System, and Pancreas",
+    "order": 14,
+    "explanation": "The Whipple procedure removes the pancreatic head, duodenum, gallbladder, and distal common bile duct (often the distal stomach), because these share blood supply, then reconstructs biliary, pancreatic, and gastric drainage."
+  },
+  {
+    "id": "gidnd-032",
+    "imageRef": "gidnd-032_gi004_f22.png",
+    "label": "Pancreatic veins",
+    "category": "Pathology",
+    "brick": "Anatomy of the Liver, Biliary System, and Pancreas",
+    "order": 14,
+    "explanation": "Splenic vein thrombosis raises pressure in short gastric/gastroepiploic tributaries, producing isolated (left-sided) gastric varices with a normal systemic portal pressure. This is a classic sequela of pancreatic body/tail disease."
+  },
+  {
+    "id": "gidnd-033",
+    "imageRef": "gidnd-033_gi004_f23.png",
+    "label": "Pancreatic lymphatics",
+    "category": "Pathology",
+    "brick": "Anatomy of the Liver, Biliary System, and Pancreas",
+    "order": 14,
+    "explanation": "Because tumor cells follow lymphatic channels, knowing the pancreatic lymphatic drainage pattern predicts where pancreatic cancer will spread to regional nodes, guiding staging and surgery."
+  },
+  {
+    "id": "gidnd-034",
+    "imageRef": "gidnd-034_gi004_f24.png",
+    "label": "Pancreatic innervation",
+    "category": "Physiology & Mechanisms",
+    "brick": "Anatomy of the Liver, Biliary System, and Pancreas",
+    "order": 14,
+    "explanation": "Sympathetic (fight-or-flight) activity stimulates alpha cells to release glucagon, mobilizing glucose, while suppressing insulin and exocrine digestive secretion. This shifts metabolism toward energy availability."
+  },
+  {
+    "id": "gidnd-035",
+    "imageRef": "gidnd-035_gi005_f03.png",
+    "label": "Lateral abdominal muscles",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Femoral and Inguinal Regions",
+    "order": 15,
+    "explanation": "Because the three layers run in differing, overlapping directions, the wall gains strength in multiple planes, resisting the strain of raised intra-abdominal pressure and protecting the viscera."
+  },
+  {
+    "id": "gidnd-036",
+    "imageRef": "gidnd-036_gi005_f04.png",
+    "label": "Abdominal wall cross-section",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Femoral and Inguinal Regions",
+    "order": 15,
+    "explanation": "The deep fascia/aponeurotic layer forming the rectus sheath provides most of the wall's strength and is the layer surgeons reappose; failure of fascial healing leads to an incisional hernia."
+  },
+  {
+    "id": "gidnd-037",
+    "imageRef": "gidnd-037_gi005_f05.png",
+    "label": "Appendectomy incision",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Femoral and Inguinal Regions",
+    "order": 15,
+    "explanation": "Splitting muscle along its fibers (a gridiron approach) rather than transecting it preserves wall strength and reduces the chance of later herniation."
+  },
+  {
+    "id": "gidnd-038",
+    "imageRef": "gidnd-038_gi005_f07.png",
+    "label": "Midline laparotomy",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Femoral and Inguinal Regions",
+    "order": 15,
+    "explanation": "A midline laparotomy separates the right and left rectus muscles at the linea alba rather than cutting muscle, so it crosses minimal vasculature and preserves the muscle bellies."
+  },
+  {
+    "id": "gidnd-039",
+    "imageRef": "gidnd-039_gi005_f09.png",
+    "label": "Diastasis recti",
+    "category": "Pathology",
+    "brick": "Anatomy of the Femoral and Inguinal Regions",
+    "order": 15,
+    "explanation": "Diastasis recti is stretching and thinning of the linea alba between the rectus muscles; because there is no fascial defect there is no incarceration risk, distinguishing it from a true hernia."
+  },
+  {
+    "id": "gidnd-040",
+    "imageRef": "gidnd-040_gi005_f13.png",
+    "label": "Regions of weakness",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Femoral and Inguinal Regions",
+    "order": 15,
+    "explanation": "A direct hernia pushes through the floor of the canal medial to the inferior epigastric vessels, bypassing the deep ring, so it rarely follows the cord into the scrotum, unlike an indirect hernia."
+  },
+  {
+    "id": "gidnd-041",
+    "imageRef": "gidnd-041_gi005_f14.png",
+    "label": "Femoral triangle",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Femoral and Inguinal Regions",
+    "order": 15,
+    "explanation": "From lateral to medial the structures are nerve, artery, vein, empty space and lymphatics (the NAVEL mnemonic); the femoral nerve lies most lateral and outside the femoral sheath."
+  },
+  {
+    "id": "gidnd-042",
+    "imageRef": "gidnd-042_gi005_f16.png",
+    "label": "Inguinal rings",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Femoral and Inguinal Regions",
+    "order": 15,
+    "explanation": "Because the deep and superficial rings do not overlie one another, raised intra-abdominal pressure presses the canal walls together like a valve, helping to prevent herniation."
+  },
+  {
+    "id": "gidnd-043",
+    "imageRef": "gidnd-043_gi005_f17.png",
+    "label": "Hesselbach's triangle",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Femoral and Inguinal Regions",
+    "order": 15,
+    "explanation": "This is Hesselbach's (inguinal) triangle; herniation through its weak floor, medial to the inferior epigastric vessels, is by definition a direct inguinal hernia."
+  },
+  {
+    "id": "gidnd-044",
+    "imageRef": "gidnd-044_gi005_f18.png",
+    "label": "Inguinal hernias",
+    "category": "Pathology",
+    "brick": "Anatomy of the Femoral and Inguinal Regions",
+    "order": 15,
+    "explanation": "An indirect inguinal hernia passes through the deep ring lateral to the inferior epigastric vessels and follows the cord because the embryonic processus vaginalis failed to close."
+  },
+  {
+    "id": "gidnd-045",
+    "imageRef": "gidnd-045_gi005_f20.png",
+    "label": "Femoral hernia",
+    "category": "Pathology",
+    "brick": "Anatomy of the Femoral and Inguinal Regions",
+    "order": 15,
+    "explanation": "The bony and ligamentous margins of the femoral ring make it small and unyielding, so herniated bowel is easily compressed, giving femoral hernias a high strangulation risk."
+  },
+  {
+    "id": "gidnd-046",
+    "imageRef": "gidnd-046_gi005_f21.png",
+    "label": "Inguinal canal",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Femoral and Inguinal Regions",
+    "order": 15,
+    "explanation": "The descent of the testis leaves a processus vaginalis that, if it fails to obliterate, allows an indirect inguinal hernia; this is much more common in males than in females."
+  },
+  {
+    "id": "gidnd-047",
+    "imageRef": "gidnd-047_gi005_f22.png",
+    "label": "Hernia types",
+    "category": "Pathology",
+    "brick": "Anatomy of the Femoral and Inguinal Regions",
+    "order": 15,
+    "explanation": "An indirect hernia enters the deep ring lateral to the inferior epigastric vessels, while a direct hernia bulges through Hesselbach's triangle medial to them; this relationship is the key distinguishing landmark."
+  },
+  {
+    "id": "gidnd-048",
+    "imageRef": "gidnd-048_gi006_f01.png",
+    "label": "Pancreas",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of the Accessory Digestive Organs",
+    "order": 16,
+    "explanation": "The rounded pale clusters are the Islets of Langerhans, the endocrine component of the pancreas. They secrete hormones (insulin from beta cells, glucagon from alpha cells, somatostatin from delta cells) into the blood, distinct from the surrounding exocrine acini that release digestive enzymes into ducts."
+  },
+  {
+    "id": "gidnd-049",
+    "imageRef": "gidnd-049_gi006_f02.png",
+    "label": "Pancreatic ducts",
+    "category": "Physiology & Mechanisms",
+    "brick": "Histology of the Accessory Digestive Organs",
+    "order": 16,
+    "explanation": "The acini produce enzyme-rich secretions, but the intercalated and larger duct epithelium (including centroacinar cells) secrete a watery, bicarbonate-rich fluid that alkalinizes and dilutes pancreatic juice as it flows toward the duodenum."
+  },
+  {
+    "id": "gidnd-050",
+    "imageRef": "gidnd-050_gi006_f09.png",
+    "label": "Gallbladder",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of the Accessory Digestive Organs",
+    "order": 16,
+    "explanation": "The gallbladder wall has a distinctive highly folded mucosa of simple columnar epithelium, a lamina propria, a muscularis with fibers in all directions, and an adventitia/serosa, but notably no muscularis mucosae or submucosa, distinguishing it from typical GI tract."
+  },
+  {
+    "id": "gidnd-051",
+    "imageRef": "gidnd-051_gi008_f02.png",
+    "label": "Ringed sideroblast",
+    "category": "Pathology",
+    "brick": "Porphyrins and Iron Homeostasis",
+    "order": 18,
+    "explanation": "The image shows a ringed sideroblast. When heme synthesis is impaired (e.g., ALAS2 deficiency in X-linked sideroblastic anemia), iron cannot be incorporated into protoporphyrin IX, so unused iron accumulates in perinuclear mitochondria and stains with Prussian blue, forming a ring around the nucleus."
+  },
+  {
+    "id": "gidnd-052",
+    "imageRef": "gidnd-052_gi008_f06.png",
+    "label": "Dubin-Johnson syndrome",
+    "category": "Pathology",
+    "brick": "Porphyrins and Iron Homeostasis",
+    "order": 18,
+    "explanation": "Dubin-Johnson syndrome is caused by defective canalicular excretion of conjugated bilirubin (MRP2/ABCC2 mutation). Accumulation of dark pigment in hepatocytes gives the characteristic glossy black liver. Rotor syndrome is similar biochemically but does not produce a black liver."
+  },
+  {
+    "id": "gidnd-053",
+    "imageRef": "gidnd-053_gi008_f07.png",
+    "label": "Phototherapy",
+    "category": "Physiology & Mechanisms",
+    "brick": "Porphyrins and Iron Homeostasis",
+    "order": 18,
+    "explanation": "Phototherapy exposes the infant to blue-green light that isomerizes unconjugated bilirubin in skin capillaries into water-soluble photoisomers, which can be excreted in urine and bile without hepatic conjugation. It does not act by inducing UDPGT or by binding albumin."
+  },
+  {
+    "id": "gidnd-054",
+    "imageRef": "gidnd-054_gi009_f02.png",
+    "label": "Portal vein thrombosis",
+    "category": "Lab & Diagnostics",
+    "brick": "Benign Liver Disease",
+    "order": 19,
+    "explanation": "A filling defect within the portal/splenic vein on contrast CT, accompanied by ascites, indicates portal vein thrombosis. The thrombus occludes portal inflow and can extend into intrahepatic branches."
+  },
+  {
+    "id": "gidnd-055",
+    "imageRef": "gidnd-055_gi009_f04.png",
+    "label": "Caudate lobe",
+    "category": "Lab & Diagnostics",
+    "brick": "Benign Liver Disease",
+    "order": 19,
+    "explanation": "The caudate lobe drains directly into the IVC via separate small veins, so it is spared in hepatic vein thrombosis and undergoes compensatory hypertrophy while the congested remainder of the liver is injured."
+  },
+  {
+    "id": "gidnd-056",
+    "imageRef": "gidnd-056_gi009_f07.png",
+    "label": "Caput medusae",
+    "category": "Pathology",
+    "brick": "Benign Liver Disease",
+    "order": 19,
+    "explanation": "Caput medusae reflects portal hypertension: elevated portal pressure is transmitted retrograde through the recanalized paraumbilical vein within the round ligament, dilating periumbilical veins that radiate from the umbilicus."
+  },
+  {
+    "id": "gidnd-057",
+    "imageRef": "gidnd-057_gi009_f09.png",
+    "label": "Nutmeg liver",
+    "category": "Pathology",
+    "brick": "Benign Liver Disease",
+    "order": 19,
+    "explanation": "The 'nutmeg liver' shows congested, blood-filled centrilobular zones alternating with paler spared periportal tissue, produced by chronic passive hepatic venous congestion such as right heart failure."
+  },
+  {
+    "id": "gidnd-058",
+    "imageRef": "gidnd-058_gi009_f12.png",
+    "label": "Interface hepatitis",
+    "category": "Pathology",
+    "brick": "Benign Liver Disease",
+    "order": 19,
+    "explanation": "Interface (piecemeal) hepatitis is inflammation at the portal-parenchymal boundary (limiting plate) and is the classic biopsy finding of autoimmune hepatitis."
+  },
+  {
+    "id": "gidnd-059",
+    "imageRef": "gidnd-059_gi009_f18.png",
+    "label": "Rumack-Matthew nomogram",
+    "category": "Lab & Diagnostics",
+    "brick": "Benign Liver Disease",
+    "order": 19,
+    "explanation": "The Rumack-Matthew nomogram plots serum acetaminophen concentration versus time since ingestion to predict hepatotoxicity risk and guide N-acetylcysteine treatment after a single acute overdose."
+  },
+  {
+    "id": "gidnd-060",
+    "imageRef": "gidnd-060_gi009_f19.png",
+    "label": "Activated charcoal",
+    "category": "Pharmacology",
+    "brick": "Benign Liver Disease",
+    "order": 19,
+    "explanation": "Activated charcoal binds (adsorbs) many drugs and toxins within the gastrointestinal lumen, reducing their systemic absorption when given shortly after ingestion."
+  },
+  {
+    "id": "gidnd-061",
+    "imageRef": "gidnd-061_gi009_f20.png",
+    "label": "Amanita phalloides",
+    "category": "Pharmacology",
+    "brick": "Benign Liver Disease",
+    "order": 19,
+    "explanation": "Amanita phalloides (death cap) contains alpha-amanitin, which inhibits RNA polymerase II, halting mRNA synthesis and causing massive hepatocyte necrosis and potential fulminant liver failure."
+  },
+  {
+    "id": "gidnd-062",
+    "imageRef": "gidnd-062_gi009_f21.png",
+    "label": "Milk thistle",
+    "category": "Pharmacology",
+    "brick": "Benign Liver Disease",
+    "order": 19,
+    "explanation": "Silibinin, derived from milk thistle, blocks hepatocyte uptake of amatoxins and improves survival in Amanita phalloides poisoning, though it cannot restore already-necrotic hepatocytes."
+  },
+  {
+    "id": "gidnd-063",
+    "imageRef": "gidnd-063_gi010_f01.png",
+    "label": "GI tract",
+    "category": "Gross Anatomy",
+    "brick": "Gastrointestinal System: Foundations and Overview",
+    "order": 1,
+    "explanation": "The gastroesophageal junction is guarded by the lower esophageal sphincter, a tonically contracted ring of smooth muscle that prevents acidic gastric contents from refluxing into the esophagus. The pyloric sphincter controls gastric emptying, the upper esophageal sphincter is skeletal muscle at the pharyngoesophageal junction, the ileocecal valve separates ileum from cecum, and the sphincter of Oddi controls bile/pancreatic outflow into the duodenum."
+  },
+  {
+    "id": "gidnd-064",
+    "imageRef": "gidnd-064_gi010_f03.png",
+    "label": "Villi",
+    "category": "Histology & Cell Biology",
+    "brick": "Gastrointestinal System: Foundations and Overview",
+    "order": 1,
+    "explanation": "Plica circulares (circular folds), villi, and microvilli (brush border) act multiplicatively to amplify the absorptive surface area of the small intestine several-hundred-fold, which is essential for efficient uptake of digested nutrients. They do not primarily affect motility, acid secretion, mucus thickness, or perfusion."
+  },
+  {
+    "id": "gidnd-065",
+    "imageRef": "gidnd-065_gi010_f05.png",
+    "label": "Myenteric plexus",
+    "category": "Histology & Cell Biology",
+    "brick": "Gastrointestinal System: Foundations and Overview",
+    "order": 1,
+    "explanation": "The myenteric (Auerbach) plexus lies between the circular and longitudinal muscularis layers and chiefly controls motility. The submucosal (Meissner) plexus, located in the submucosa, regulates secretion and local blood flow. The other options are not primary functions of the myenteric plexus."
+  },
+  {
+    "id": "gidnd-066",
+    "imageRef": "gidnd-066_gi010_f06.png",
+    "label": "Parietal cell",
+    "category": "Physiology & Mechanisms",
+    "brick": "Gastrointestinal System: Foundations and Overview",
+    "order": 1,
+    "explanation": "The parietal cell's apical H+/K+ ATPase exchanges intracellular H+ for luminal K+, generating gastric acid; it is the pharmacologic target of proton pump inhibitors. The Na+/K+ ATPase maintains basolateral gradients, the Na+/H+ exchanger regulates pH elsewhere, CFTR secretes chloride, and SGLT1 absorbs glucose in the small intestine."
+  },
+  {
+    "id": "gidnd-067",
+    "imageRef": "gidnd-067_gi011_f01.png",
+    "label": "Hepatic steatosis",
+    "category": "Pathology",
+    "brick": "Metabolic Dysfunction-Associated Steatotic Liver Disease",
+    "order": 20,
+    "explanation": "In hepatic steatosis, triglyceride droplets coalesce into a single large vacuole that pushes the nucleus to the periphery, producing macrovesicular fat. Zone 3 (centrilobular) accentuation is characteristic of adult MASLD."
+  },
+  {
+    "id": "gidnd-068",
+    "imageRef": "gidnd-068_gi012_f01.png",
+    "label": "Alcoholic liver disease",
+    "category": "Pathology",
+    "brick": "Alcohol-Associated Liver Disease",
+    "order": 21,
+    "explanation": "In alcohol-associated liver injury, activated hepatic stellate cells transform into collagen-secreting myofibroblasts that deposit the bridging bands of fibrosis characteristic of cirrhosis. Kupffer cells drive inflammation but do not lay down collagen."
+  },
+  {
+    "id": "gidnd-069",
+    "imageRef": "gidnd-069_gi012_f02.png",
+    "label": "Hepatic steatosis",
+    "category": "Pathology",
+    "brick": "Alcohol-Associated Liver Disease",
+    "order": 21,
+    "explanation": "Macrovesicular hepatic steatosis in alcohol use results from accumulation of triglycerides within hepatocytes, driven by increased NADH shifting metabolism toward lipogenesis and away from beta-oxidation."
+  },
+  {
+    "id": "gidnd-070",
+    "imageRef": "gidnd-070_gi012_f03.png",
+    "label": "Steatohepatitis",
+    "category": "Pathology",
+    "brick": "Alcohol-Associated Liver Disease",
+    "order": 21,
+    "explanation": "Neutrophilic inflammation superimposed on fatty change defines steatohepatitis, a more severe and potentially irreversible stage than simple steatosis. The neutrophils are drawn in by cytokines from activated Kupffer cells."
+  },
+  {
+    "id": "gidnd-071",
+    "imageRef": "gidnd-071_gi012_f04.png",
+    "label": "Normal liver",
+    "category": "Histology & Cell Biology",
+    "brick": "Alcohol-Associated Liver Disease",
+    "order": 21,
+    "explanation": "Normal hepatic architecture consists of hepatocyte cords radiating from central veins, separated by sinusoids, with intact lobular structure and no accumulated fat, inflammatory infiltrate, or collagen deposition."
+  },
+  {
+    "id": "gidnd-072",
+    "imageRef": "gidnd-072_gi012_f05.png",
+    "label": "Mallory bodies",
+    "category": "Pathology",
+    "brick": "Alcohol-Associated Liver Disease",
+    "order": 21,
+    "explanation": "The rope-like pink inclusions are Mallory bodies (Mallory-Denk hyaline), which are clumps of misfolded intermediate filaments such as cytokeratins found in damaged, ballooned hepatocytes."
+  },
+  {
+    "id": "gidnd-073",
+    "imageRef": "gidnd-073_gi012_f06.png",
+    "label": "Cirrhosis",
+    "category": "Pathology",
+    "brick": "Alcohol-Associated Liver Disease",
+    "order": 21,
+    "explanation": "Bridging fibrosis surrounding regenerative nodules is the defining architecture of cirrhosis, the irreversible end stage of alcohol-associated liver disease with disrupted sinusoidal architecture and impaired function."
+  },
+  {
+    "id": "gidnd-074",
+    "imageRef": "gidnd-074_gi012_f07.png",
+    "label": "Dupuytren contracture",
+    "category": "Pathology",
+    "brick": "Alcohol-Associated Liver Disease",
+    "order": 21,
+    "explanation": "Dupuytren contracture is a benign fibrosing condition in which rope-like cords of collagen in the palmar fascia pull the fingers inward; it is associated with chronic alcohol use, though the mechanism is unknown."
+  },
+  {
+    "id": "gidnd-075",
+    "imageRef": "gidnd-075_gi012_f09.png",
+    "label": "Fatty liver CT",
+    "category": "Lab & Diagnostics",
+    "brick": "Alcohol-Associated Liver Disease",
+    "order": 21,
+    "explanation": "Fat has low attenuation on CT, so a steatotic liver appears darker (reduced attenuation) than a normal liver, and may appear lower in density than the spleen or intrahepatic vessels."
+  },
+  {
+    "id": "gidnd-076",
+    "imageRef": "gidnd-076_gi013_f03.png",
+    "label": "Gluconeogenesis",
+    "category": "Physiology & Mechanisms",
+    "brick": "Hepatic Ethanol Metabolism",
+    "order": 22,
+    "explanation": "Ethanol oxidation floods the cell with NADH, raising the NADH/NAD+ ratio. This drives lactate dehydrogenase (pyruvate to lactate) and malate dehydrogenase (oxaloacetate to malate), depleting gluconeogenic precursors and causing fasting hypoglycemia."
+  },
+  {
+    "id": "gidnd-077",
+    "imageRef": "gidnd-077_gi014_f01.png",
+    "label": "Kayser-Fleischer rings",
+    "category": "Pathology",
+    "brick": "Inherited Metabolic Liver Diseases",
+    "order": 23,
+    "explanation": "The pigmented ring is a Kayser-Fleischer ring, caused by copper depositing in the Descemet membrane of the cornea in Wilson disease due to impaired biliary copper excretion."
+  },
+  {
+    "id": "gidnd-078",
+    "imageRef": "gidnd-078_gi014_f04.png",
+    "label": "Iron liver biopsy",
+    "category": "Lab & Diagnostics",
+    "brick": "Inherited Metabolic Liver Diseases",
+    "order": 23,
+    "explanation": "The Prussian blue (Perls) reaction stains ferric iron in hemosiderin bright blue, demonstrating iron overload within hepatocytes and Kupffer cells in hemochromatosis."
+  },
+  {
+    "id": "gidnd-079",
+    "imageRef": "gidnd-079_gi014_f05.png",
+    "label": "A1AT globules",
+    "category": "Pathology",
+    "brick": "Inherited Metabolic Liver Diseases",
+    "order": 23,
+    "explanation": "In alpha-1 antitrypsin deficiency, misfolded A1AT accumulates in the hepatocyte endoplasmic reticulum as globules that are PAS-positive and resistant to diastase digestion."
+  },
+  {
+    "id": "gidnd-080",
+    "imageRef": "gidnd-080_gi015_f02.png",
+    "label": "Caput medusae",
+    "category": "Pathology",
+    "brick": "Cirrhosis and Portal Hypertension",
+    "order": 24,
+    "explanation": "Caput medusae results from anastomosis between engorged paraumbilical veins and small epigastric veins of the abdominal wall, driven by portal hypertension. Recanalization of the paraumbilical/umbilical vein produces the visible radiating collaterals."
+  },
+  {
+    "id": "gidnd-081",
+    "imageRef": "gidnd-081_gi015_f03.png",
+    "label": "Ascites",
+    "category": "Pathology",
+    "brick": "Cirrhosis and Portal Hypertension",
+    "order": 24,
+    "explanation": "Ascites in cirrhosis is driven chiefly by portal hypertension (raised hydrostatic pressure) together with hypoalbuminemia (low oncotic pressure) and renal sodium/water retention from systemic vasodilation. This produces tense abdominal distention with shifting dullness."
+  },
+  {
+    "id": "gidnd-082",
+    "imageRef": "gidnd-082_gi015_f06.png",
+    "label": "Cirrhosis histology",
+    "category": "Histology & Cell Biology",
+    "brick": "Cirrhosis and Portal Hypertension",
+    "order": 24,
+    "explanation": "Cirrhosis is defined histologically by bridging fibrous septa (collagen produced by activated hepatic stellate cells) enclosing regenerative nodules of hepatocytes, disrupting normal lobular architecture and sinusoidal blood flow."
+  },
+  {
+    "id": "gidnd-083",
+    "imageRef": "gidnd-083_gi015_f07.png",
+    "label": "Liver ultrasound",
+    "category": "Lab & Diagnostics",
+    "brick": "Cirrhosis and Portal Hypertension",
+    "order": 24,
+    "explanation": "In cirrhosis the liver becomes small with coarse echotexture and a nodular surface on ultrasound. Imaging supports the diagnosis but is not by itself sufficiently sensitive or specific to establish cirrhosis definitively."
+  },
+  {
+    "id": "gidnd-084",
+    "imageRef": "gidnd-084_gi016_f05.png",
+    "label": "Liver flukes",
+    "category": "Pathology",
+    "brick": "Infectious Hepatic Abscesses and Flukes",
+    "order": 25,
+    "explanation": "The flat, leaf-shaped worms shown are liver flukes, members of the class Trematoda (phylum Platyhelminthes). Examples that invade the biliary tree include Fasciola hepatica, Clonorchis sinensis, and Opisthorchis species."
+  },
+  {
+    "id": "gidnd-085",
+    "imageRef": "gidnd-085_gi017_f03.png",
+    "label": "HCV replication",
+    "category": "Physiology & Mechanisms",
+    "brick": "Drugs to Treat Hepatitis B and C",
+    "order": 26,
+    "explanation": "The figure depicts the hepatitis C virus (HCV) life cycle. HCV is a flavivirus with a positive-sense single-stranded RNA genome that can be directly translated by host ribosomes, and its NS3/4A, NS5A, and NS5B proteins are the targets of direct-acting antivirals."
+  },
+  {
+    "id": "gidnd-086",
+    "imageRef": "gidnd-086_gi018_f01.png",
+    "label": "Biliary tree",
+    "category": "Gross Anatomy",
+    "brick": "Noninfectious Disorders of the Biliary System",
+    "order": 27,
+    "explanation": "The green branching structures represent the biliary tree (intrahepatic ducts, hepatic ducts, and common bile duct), which carry bile from hepatocytes to the gallbladder and duodenum. Obstruction at different levels of this tree produces intrahepatic versus extrahepatic cholestasis."
+  },
+  {
+    "id": "gidnd-087",
+    "imageRef": "gidnd-087_gi018_f10.png",
+    "label": "Acute cholecystitis",
+    "category": "Lab & Diagnostics",
+    "brick": "Noninfectious Disorders of the Biliary System",
+    "order": 27,
+    "explanation": "Wall thickening, pericholecystic fluid, a stone, and a sonographic Murphy sign indicate acute cholecystitis, inflammation of the gallbladder that typically follows impaction of a stone in the cystic duct. Untreated, it risks gallbladder necrosis and perforation."
+  },
+  {
+    "id": "gidnd-088",
+    "imageRef": "gidnd-088_gi019_f01.png",
+    "label": "Hepatic hemangioma",
+    "category": "Histology & Cell Biology",
+    "brick": "Hepatic and Biliary Neoplasms",
+    "order": 28,
+    "explanation": "Hepatic hemangiomas are the most common benign liver tumors and consist of dilated, blood-filled vascular channels lined by endothelium with variably sized channels and loose fibrous stroma, reflecting their nature as congenital vascular malformations."
+  },
+  {
+    "id": "gidnd-089",
+    "imageRef": "gidnd-089_gi019_f03.png",
+    "label": "Focal nodular hyperplasia",
+    "category": "Lab & Diagnostics",
+    "brick": "Hepatic and Biliary Neoplasms",
+    "order": 28,
+    "explanation": "Focal nodular hyperplasia is a benign, non-hormone-dependent lesion characterized by hyperplastic hepatocytes arranged around a central fibrous (stellate) scar, appearing as a well-circumscribed homogeneously enhancing mass with a central scar on imaging."
+  },
+  {
+    "id": "gidnd-090",
+    "imageRef": "gidnd-090_gi019_f04.png",
+    "label": "Hepatic adenoma",
+    "category": "Lab & Diagnostics",
+    "brick": "Hepatic and Biliary Neoplasms",
+    "order": 28,
+    "explanation": "Hepatic adenomas are benign epithelial tumors strongly associated with oral contraceptive and anabolic steroid use; they are highly vascular and show bright arterial-phase enhancement without the central scar seen in focal nodular hyperplasia."
+  },
+  {
+    "id": "gidnd-091",
+    "imageRef": "gidnd-091_gi019_f07.png",
+    "label": "Hepatocellular carcinoma",
+    "category": "Histology & Cell Biology",
+    "brick": "Hepatic and Biliary Neoplasms",
+    "order": 28,
+    "explanation": "Hepatocellular carcinoma consists of sheets of high-grade tumor cells with abundant cytoplasm and large abnormal nuclei; the presence of bile production (brown pigment) is a distinguishing feature confirming hepatocellular origin."
+  },
+  {
+    "id": "gidnd-092",
+    "imageRef": "gidnd-092_gi019_f08.png",
+    "label": "Hepatocellular carcinoma",
+    "category": "Lab & Diagnostics",
+    "brick": "Hepatic and Biliary Neoplasms",
+    "order": 28,
+    "explanation": "In a patient with cirrhosis, imaging evidence of a hepatic mass combined with an elevated serum AFP is usually sufficient to diagnose hepatocellular carcinoma without biopsy, which is contraindicated due to hemorrhage and seeding risk."
+  },
+  {
+    "id": "gidnd-093",
+    "imageRef": "gidnd-093_gi020_f01.png",
+    "label": "Peritoneum",
+    "category": "Histology & Cell Biology",
+    "brick": "Peritonitis",
+    "order": 29,
+    "explanation": "The peritoneum is a serous membrane whose surface is a single layer of flattened mesothelial cells (simple squamous epithelium) resting on a thin layer of connective tissue; this smooth surface plus a small amount of serous fluid lets the visceral and parietal layers glide over one another."
+  },
+  {
+    "id": "gidnd-094",
+    "imageRef": "gidnd-094_gi020_f03.png",
+    "label": "Peritonitis",
+    "category": "Pathology",
+    "brick": "Peritonitis",
+    "order": 29,
+    "explanation": "Disruption of a hollow viscus (here, a colonic perforation) spills enteric flora into the peritoneal cavity, producing secondary peritonitis. It is characteristically polymicrobial and requires surgical source control in addition to broad-spectrum antibiotics."
+  },
+  {
+    "id": "gidnd-095",
+    "imageRef": "gidnd-095_gi020_f04.png",
+    "label": "Peritoneal dialysis",
+    "category": "Physiology & Mechanisms",
+    "brick": "Peritonitis",
+    "order": 29,
+    "explanation": "In peritoneal dialysis the peritoneum acts as a semipermeable membrane; waste solutes move by passive diffusion from the higher-concentration blood into the lower-concentration dialysate, which is then drained and replaced."
+  },
+  {
+    "id": "gidnd-096",
+    "imageRef": "gidnd-096_gi020_f05.png",
+    "label": "Pneumoperitoneum",
+    "category": "Lab & Diagnostics",
+    "brick": "Peritonitis",
+    "order": 29,
+    "explanation": "An upright chest film is sensitive for detecting free intraperitoneal air, seen as lucent air collections under the diaphragm (pneumoperitoneum). This suggests perforation of a hollow viscus, such as a perforated duodenal ulcer, and mandates surgical evaluation."
+  },
+  {
+    "id": "gidnd-097",
+    "imageRef": "gidnd-097_gi020_f06.png",
+    "label": "Diverticulitis",
+    "category": "Lab & Diagnostics",
+    "brick": "Peritonitis",
+    "order": 29,
+    "explanation": "Segmental sigmoid wall thickening with pericolic fat stranding, free fluid, and small extraluminal gas locules is classic for acute diverticulitis with microperforation, a common cause of localized secondary peritonitis."
+  },
+  {
+    "id": "gidnd-098",
+    "imageRef": "gidnd-098_gi021_f03.png",
+    "label": "Z line",
+    "category": "Pathology",
+    "brick": "Histology of the Gastrointestinal Tract",
+    "order": 2,
+    "explanation": "At the gastroesophageal junction, reflux-induced replacement of squamous epithelium by columnar epithelium with goblet cells (Barrett esophagus) predisposes to esophageal adenocarcinoma."
+  },
+  {
+    "id": "gidnd-099",
+    "imageRef": "gidnd-099_gi021_f05.png",
+    "label": "Gastric pits",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of the Gastrointestinal Tract",
+    "order": 2,
+    "explanation": "The cardia/antrum surface and foveolar (pit) cells are mucus-secreting, protecting the epithelium from acid."
+  },
+  {
+    "id": "gidnd-100",
+    "imageRef": "gidnd-100_gi021_f06.png",
+    "label": "Parietal cells",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of the Gastrointestinal Tract",
+    "order": 2,
+    "explanation": "Parietal cells of the gastric body/fundus secrete both HCl and intrinsic factor, the latter required for vitamin B12 absorption in the ileum."
+  },
+  {
+    "id": "gidnd-101",
+    "imageRef": "gidnd-101_gi021_f07.png",
+    "label": "Plicae circulares",
+    "category": "Gross Anatomy",
+    "brick": "Histology of the Gastrointestinal Tract",
+    "order": 2,
+    "explanation": "Plicae circulares are most highly concentrated in the jejunum and decrease toward the proximal duodenum and distal ileum."
+  },
+  {
+    "id": "gidnd-102",
+    "imageRef": "gidnd-102_gi021_f08.png",
+    "label": "Intestinal villi",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of the Gastrointestinal Tract",
+    "order": 2,
+    "explanation": "Enterocytes covering the villi have apical microvilli forming the brush border, dramatically increasing absorptive surface area."
+  },
+  {
+    "id": "gidnd-103",
+    "imageRef": "gidnd-103_gi021_f11.png",
+    "label": "Brunner glands",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of the Gastrointestinal Tract",
+    "order": 2,
+    "explanation": "Brunner glands reside in the submucosa and are unique to the duodenum, neutralizing gastric acid entering from the stomach."
+  },
+  {
+    "id": "gidnd-104",
+    "imageRef": "gidnd-104_gi021_f12.png",
+    "label": "Paneth cells",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of the Gastrointestinal Tract",
+    "order": 2,
+    "explanation": "Paneth cells sit at the crypt base and release antimicrobial defensins, lysozyme, and phospholipase A2, protecting stem cells."
+  },
+  {
+    "id": "gidnd-105",
+    "imageRef": "gidnd-105_gi021_f13.png",
+    "label": "Peyer patches",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of the Gastrointestinal Tract",
+    "order": 2,
+    "explanation": "Peyer patches are aggregated lymphoid follicles concentrated in the ileum, providing mucosal immune surveillance."
+  },
+  {
+    "id": "gidnd-106",
+    "imageRef": "gidnd-106_gi021_f14.png",
+    "label": "Colonic crypts",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of the Gastrointestinal Tract",
+    "order": 2,
+    "explanation": "The colon has abundant goblet cells that secrete mucus to lubricate compacting feces; it lacks villi."
+  },
+  {
+    "id": "gidnd-107",
+    "imageRef": "gidnd-107_gi021_f15.png",
+    "label": "Appendix",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of the Gastrointestinal Tract",
+    "order": 2,
+    "explanation": "The appendix mimics colonic mucosa but has prominent lymphoid nodules extending into the submucosa and effacing the muscularis mucosae."
+  },
+  {
+    "id": "gidnd-108",
+    "imageRef": "gidnd-108_gi021_f16.png",
+    "label": "Anorectal junction",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of the Gastrointestinal Tract",
+    "order": 2,
+    "explanation": "Stratified squamous epithelium at the anorectal junction resists the forceful, abrasive luminal functions of defecation."
+  },
+  {
+    "id": "gidnd-109",
+    "imageRef": "gidnd-109_gi022_f07.png",
+    "label": "Pancreatic Stellate Cell",
+    "category": "Physiology & Mechanisms",
+    "brick": "Acute and Chronic Pancreatitis",
+    "order": 30,
+    "explanation": "Recurrent injury activates normally quiescent, vitamin A-storing pancreatic stellate cells, which lose their lipid droplets and transform into myofibroblast-like cells that deposit collagen and extracellular matrix, driving progressive fibrosis and ductal narrowing."
+  },
+  {
+    "id": "gidnd-110",
+    "imageRef": "gidnd-110_gi022_f08.png",
+    "label": "Pancreas Divisum",
+    "category": "Gross Anatomy",
+    "brick": "Acute and Chronic Pancreatitis",
+    "order": 30,
+    "explanation": "Failure of dorsal and ventral duct fusion routes most pancreatic juice through the small minor papilla; the relative outflow resistance can raise ductal pressure and predispose to recurrent acute or chronic pancreatitis, though most cases are asymptomatic."
+  },
+  {
+    "id": "gidnd-111",
+    "imageRef": "gidnd-111_gi022_f09.png",
+    "label": "Pancreatic Calcifications",
+    "category": "Lab & Diagnostics",
+    "brick": "Acute and Chronic Pancreatitis",
+    "order": 30,
+    "explanation": "Parenchymal calcifications are the most reliable imaging finding of established chronic pancreatitis, reflecting calcified intraductal protein plugs; they are nearly 100% specific and are most common in advanced alcohol-related disease."
+  },
+  {
+    "id": "gidnd-112",
+    "imageRef": "gidnd-112_gi023_f01.png",
+    "label": "p53 pathway",
+    "category": "Physiology & Mechanisms",
+    "brick": "Pancreatic Carcinoma",
+    "order": 31,
+    "explanation": "The pathway shown centers on p53, the tumor-suppressor 'guardian of the genome,' which is encoded by TP53 on chromosome 17p. p53 halts the cell cycle for DNA repair or triggers apoptosis; its inactivation is a late-stage event in ~50-75% of pancreatic adenocarcinomas. KRAS is on 12p, p16/CDKN2A on 9p, and DPC4/SMAD4 on 18q."
+  },
+  {
+    "id": "gidnd-113",
+    "imageRef": "gidnd-113_gi023_f05.png",
+    "label": "Double-duct sign",
+    "category": "Lab & Diagnostics",
+    "brick": "Pancreatic Carcinoma",
+    "order": 31,
+    "explanation": "A mass in the pancreatic head can simultaneously obstruct the common bile duct and the main pancreatic duct, dilating both. This 'double-duct sign' is highly suggestive of pancreatic head carcinoma. The double-bubble sign refers to duodenal atresia, and the colon cutoff/sentinel loop signs are seen in pancreatitis."
+  },
+  {
+    "id": "gidnd-114",
+    "imageRef": "gidnd-114_gi024_f01.png",
+    "label": "Oral cavity",
+    "category": "Gross Anatomy",
+    "brick": "Gross Anatomy and Histology of the Oral Region",
+    "order": 3,
+    "explanation": "The image shows a lateral profile of the head with structures cut through the midline (nasal septum, tongue, uvula, epiglottis all visible in a single vertical slice), which is the defining feature of a midsagittal section. Coronal and transverse planes would not display the anterior-to-posterior continuity of the oral cavity into the pharynx."
+  },
+  {
+    "id": "gidnd-115",
+    "imageRef": "gidnd-115_gi024_f04.png",
+    "label": "Lips",
+    "category": "Gross Anatomy",
+    "brick": "Gross Anatomy and Histology of the Oral Region",
+    "order": 3,
+    "explanation": "The vermilion border is the transition between the red lip mucosa (vermilion) and the adjacent facial skin. Because even a 1-mm step-off is visible, it must be aligned exactly during repair. The other choices describe different anatomical junctions unrelated to this labial landmark."
+  },
+  {
+    "id": "gidnd-116",
+    "imageRef": "gidnd-116_gi024_f05.png",
+    "label": "Vermilion border",
+    "category": "Gross Anatomy",
+    "brick": "Gross Anatomy and Histology of the Oral Region",
+    "order": 3,
+    "explanation": "When a laceration crosses the vermilion border, the first suture must be placed to reappose the vermilion border itself, because any misalignment of this high-contrast line is immediately noticeable. Only after this landmark is aligned are the remaining sutures placed."
+  },
+  {
+    "id": "gidnd-117",
+    "imageRef": "gidnd-117_gi024_f06.png",
+    "label": "Parotid duct",
+    "category": "Gross Anatomy",
+    "brick": "Gross Anatomy and Histology of the Oral Region",
+    "order": 3,
+    "explanation": "The parotid duct opens into the oral vestibule at a papilla opposite the maxillary (upper) second molar. This is a key landmark for assessing parotid gland function, cannulating the duct, or evaluating obstruction. The other locations do not correspond to any major salivary duct opening."
+  },
+  {
+    "id": "gidnd-118",
+    "imageRef": "gidnd-118_gi024_f07.png",
+    "label": "Tongue",
+    "category": "Gross Anatomy",
+    "brick": "Gross Anatomy and Histology of the Oral Region",
+    "order": 3,
+    "explanation": "The foramen cecum, at the apex of the sulcus terminalis, marks the origin of the thyroid diverticulum, which descends via the thyroglossal duct. Persistence of this tract can produce a thyroglossal duct cyst or a lingual thyroid. The salivary and parathyroid glands have entirely different embryologic origins."
+  },
+  {
+    "id": "gidnd-119",
+    "imageRef": "gidnd-119_gi024_f11.png",
+    "label": "Tongue deviation",
+    "category": "Pathology",
+    "brick": "Gross Anatomy and Histology of the Oral Region",
+    "order": 3,
+    "explanation": "The genioglossus protrudes the tongue and pushes it to the opposite side. With a CN XII lesion, the weak side cannot push, so the intact genioglossus drives the tongue toward the injured (ipsilateral) side. This 'lick your wounds' rule distinguishes it from the contralateral deviation seen with upper motor neuron lesions."
+  },
+  {
+    "id": "gidnd-120",
+    "imageRef": "gidnd-120_gi024_f12.png",
+    "label": "Hard palate",
+    "category": "Gross Anatomy",
+    "brick": "Gross Anatomy and Histology of the Oral Region",
+    "order": 3,
+    "explanation": "The hard palate forms from fusion of the palatine processes of the maxillae and the horizontal plates of the palatine bones; failure of fusion produces a cleft palate, causing a communication between the oral and nasal cavities. Cleft lip results from failure of fusion of the lip prominences, a separate process."
+  },
+  {
+    "id": "gidnd-121",
+    "imageRef": "gidnd-121_gi024_f14.png",
+    "label": "Sublingual region",
+    "category": "Gross Anatomy",
+    "brick": "Gross Anatomy and Histology of the Oral Region",
+    "order": 3,
+    "explanation": "The submandibular (Wharton's) ducts open at the sublingual caruncles beside the frenulum, so these landmarks are used to assess salivary flow and to detect duct obstruction such as salivary stones. Taste, tongue strength (CN XII), and the gag reflex (CN IX/X) are assessed by other means."
+  },
+  {
+    "id": "gidnd-122",
+    "imageRef": "gidnd-122_gi024_f17.png",
+    "label": "Salivary glands",
+    "category": "Physiology & Mechanisms",
+    "brick": "Gross Anatomy and Histology of the Oral Region",
+    "order": 3,
+    "explanation": "Saliva's near-neutral pH and bicarbonate content buffer acids, protecting the teeth from demineralization and the mucosa from injury. Bile and fat emulsification occur in the small intestine, intrinsic factor is secreted by gastric parietal cells, and clotting is a plasma function, none of which are salivary roles."
+  },
+  {
+    "id": "gidnd-123",
+    "imageRef": "gidnd-123_gi024_f20.png",
+    "label": "Serous demilunes",
+    "category": "Histology & Cell Biology",
+    "brick": "Gross Anatomy and Histology of the Oral Region",
+    "order": 3,
+    "explanation": "In mixed sero-mucous glands, the serous cells form crescent-shaped caps called serous demilunes around mucous acini, adding enzymes such as lysozyme to the secretion. Intercalated ducts are conduits, myoepithelial cells are contractile basket cells, and Paneth cells belong to intestinal crypts, not salivary glands."
+  },
+  {
+    "id": "gidnd-124",
+    "imageRef": "gidnd-124_gi025_f01.png",
+    "label": "GI blood supply",
+    "category": "Gross Anatomy",
+    "brick": "Gastrointestinal Blood Supply and Innervation",
+    "order": 4,
+    "explanation": "The most inferior of the three unpaired anterior aortic branches is the inferior mesenteric artery (IMA), which supplies hindgut derivatives including the descending and sigmoid colon. The stomach, duodenum, spleen, and liver are foregut structures supplied by the celiac trunk."
+  },
+  {
+    "id": "gidnd-125",
+    "imageRef": "gidnd-125_gi025_f04.png",
+    "label": "Midgut arteries",
+    "category": "Gross Anatomy",
+    "brick": "Gastrointestinal Blood Supply and Innervation",
+    "order": 4,
+    "explanation": "The splenic flexure lies at the junction of the SMA and IMA territories (a watershed area) and is particularly susceptible to ischemic colitis when perfusion falls, owing to limited collateral circulation."
+  },
+  {
+    "id": "gidnd-126",
+    "imageRef": "gidnd-126_gi025_f06.png",
+    "label": "Bowel necrosis",
+    "category": "Pathology",
+    "brick": "Gastrointestinal Blood Supply and Innervation",
+    "order": 4,
+    "explanation": "Acute occlusion of the SMA, most often from a cardioembolic embolus, infarcts the entire midgut (jejunum, ileum, and proximal colon), producing the dusky, hemorrhagic necrosis shown. Because loss of the midgut is often unsurvivable, flow must be restored rapidly."
+  },
+  {
+    "id": "gidnd-127",
+    "imageRef": "gidnd-127_gi025_f08.png",
+    "label": "Portal drainage",
+    "category": "Gross Anatomy",
+    "brick": "Gastrointestinal Blood Supply and Innervation",
+    "order": 4,
+    "explanation": "Venous blood from the GI tract enters the hepatic portal system so the liver can process absorbed nutrients before the blood reaches the IVC and systemic circulation. The portal vein forms from the confluence of the splenic and superior mesenteric veins."
+  },
+  {
+    "id": "gidnd-128",
+    "imageRef": "gidnd-128_gi025_f09.png",
+    "label": "Esophageal varices",
+    "category": "Pathology",
+    "brick": "Gastrointestinal Blood Supply and Innervation",
+    "order": 4,
+    "explanation": "In portal hypertension, elevated pressure is transmitted through the left gastric vein into submucosal esophageal veins, forming esophageal varices. These are prone to life-threatening rupture, which classically presents as hematemesis."
+  },
+  {
+    "id": "gidnd-129",
+    "imageRef": "gidnd-129_gi025_f10.png",
+    "label": "Abdominal lymphatics",
+    "category": "Gross Anatomy",
+    "brick": "Gastrointestinal Blood Supply and Innervation",
+    "order": 4,
+    "explanation": "Because abdominal lymphatics follow the arterial supply, nodes along the left gastric artery (a branch of the celiac trunk) drain the foregut-derived stomach. The distal colon, rectum, and appendix drain along mesenteric and iliac chains instead."
+  },
+  {
+    "id": "gidnd-130",
+    "imageRef": "gidnd-130_gi025_f11.png",
+    "label": "Parasympathetic innervation",
+    "category": "Physiology & Mechanisms",
+    "brick": "Gastrointestinal Blood Supply and Innervation",
+    "order": 4,
+    "explanation": "Parasympathetic innervation (via the vagus nerve to foregut/midgut and pelvic splanchnic nerves to hindgut) promotes GI motility and secretion, opposing sympathetic activity that decreases these functions."
+  },
+  {
+    "id": "gidnd-131",
+    "imageRef": "gidnd-131_gi025_f15.png",
+    "label": "Dermatome map",
+    "category": "Physiology & Mechanisms",
+    "brick": "Gastrointestinal Blood Supply and Innervation",
+    "order": 4,
+    "explanation": "Visceral afferent fibers travel with sympathetic fibers and enter the spinal cord through the dorsal roots at the same levels as somatic sensory fibers. The brain misinterprets this convergent input as arising from the corresponding somatic dermatome, producing referred pain."
+  },
+  {
+    "id": "gidnd-132",
+    "imageRef": "gidnd-132_gi026_f01.png",
+    "label": "GI tract",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Gastrointestinal Tract",
+    "order": 5,
+    "explanation": "The peritoneum is the serous membrane that lines the abdominal cavity and invests its organs, classifying them as intraperitoneal or retroperitoneal. The pleura and pericardium line the thoracic cavities, and deep fascia is not a serous membrane."
+  },
+  {
+    "id": "gidnd-133",
+    "imageRef": "gidnd-133_gi026_f03.png",
+    "label": "Mesentery",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Gastrointestinal Tract",
+    "order": 5,
+    "explanation": "The mesentery proper suspends the small bowel and transmits the superior mesenteric artery and vein, autonomic nerves, and lymphatics. The portal triad runs in the hepatoduodenal ligament, not the small-bowel mesentery."
+  },
+  {
+    "id": "gidnd-134",
+    "imageRef": "gidnd-134_gi026_f11.png",
+    "label": "Falciform ligament",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Gastrointestinal Tract",
+    "order": 5,
+    "explanation": "The ligamentum teres hepatis is the fibrous remnant of the left umbilical vein. The ductus venosus becomes the ligamentum venosum, the ductus arteriosus becomes the ligamentum arteriosum, and the umbilical arteries become the medial umbilical ligaments."
+  },
+  {
+    "id": "gidnd-135",
+    "imageRef": "gidnd-135_gi026_f14.png",
+    "label": "Cricopharyngeus",
+    "category": "Pathology",
+    "brick": "Anatomy of the Gastrointestinal Tract",
+    "order": 5,
+    "explanation": "Impaired relaxation of the cricopharyngeus raises hypopharyngeal pressure and produces a Zenker (pulsion) diverticulum just above it. Achalasia involves the LES, Barrett is metaplasia from reflux, and Mallory-Weiss is a mucosal tear from retching."
+  },
+  {
+    "id": "gidnd-136",
+    "imageRef": "gidnd-136_gi026_f15.png",
+    "label": "Lower esophageal sphincter",
+    "category": "Physiology & Mechanisms",
+    "brick": "Anatomy of the Gastrointestinal Tract",
+    "order": 5,
+    "explanation": "The lower esophageal sphincter's tonic contraction prevents reflux; low resting tone allows acid reflux and GERD. Achalasia is failure of relaxation (increased tone), Zenker involves the UES, and spasm is a motility disorder."
+  },
+  {
+    "id": "gidnd-137",
+    "imageRef": "gidnd-137_gi026_f17.png",
+    "label": "Stomach",
+    "category": "Physiology & Mechanisms",
+    "brick": "Anatomy of the Gastrointestinal Tract",
+    "order": 5,
+    "explanation": "Parietal cells of the gastric body and fundus secrete HCl and intrinsic factor (needed for B12 absorption). Gastrin/somatostatin are from endocrine cells, pepsinogen from chief cells, and secretin/CCK from the duodenum."
+  },
+  {
+    "id": "gidnd-138",
+    "imageRef": "gidnd-138_gi026_f19.png",
+    "label": "Angle of His",
+    "category": "Physiology & Mechanisms",
+    "brick": "Anatomy of the Gastrointestinal Tract",
+    "order": 5,
+    "explanation": "The angle of His acts as a flap valve reinforcing the antireflux barrier; when blunted (e.g., by hiatal hernia) reflux increases. The other conditions are unrelated to this angle."
+  },
+  {
+    "id": "gidnd-139",
+    "imageRef": "gidnd-139_gi026_f20.png",
+    "label": "Hiatal hernia",
+    "category": "Pathology",
+    "brick": "Anatomy of the Gastrointestinal Tract",
+    "order": 5,
+    "explanation": "A sliding hiatal hernia moves the gastroesophageal junction above the diaphragm and blunts the angle of His, decoupling the LES from crural support and promoting reflux/GERD."
+  },
+  {
+    "id": "gidnd-140",
+    "imageRef": "gidnd-140_gi026_f22.png",
+    "label": "Duodenum",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Gastrointestinal Tract",
+    "order": 5,
+    "explanation": "The common bile duct and main pancreatic duct join and drain at the major duodenal papilla in the second part of the duodenum. The minor papilla drains only the accessory pancreatic duct."
+  },
+  {
+    "id": "gidnd-141",
+    "imageRef": "gidnd-141_gi026_f26.png",
+    "label": "Pectinate line",
+    "category": "Gross Anatomy",
+    "brick": "Anatomy of the Gastrointestinal Tract",
+    "order": 5,
+    "explanation": "Below the pectinate (dentate) line, drainage is systemic through inferior rectal veins to the internal pudendal and internal iliac veins; above it, drainage is portal via the superior rectal vein, which is why this line marks a portosystemic anastomosis."
+  },
+  {
+    "id": "gidnd-142",
+    "imageRef": "gidnd-142_gi026_f27.png",
+    "label": "Puborectalis",
+    "category": "Physiology & Mechanisms",
+    "brick": "Anatomy of the Gastrointestinal Tract",
+    "order": 5,
+    "explanation": "When the puborectalis relaxes during defecation, the anorectal angle straightens, allowing stool to pass more easily; at rest its tonic contraction keeps the angle acute to maintain continence."
+  },
+  {
+    "id": "gidnd-143",
+    "imageRef": "gidnd-143_gi027_f02.png",
+    "label": "Trilaminar embryo",
+    "category": "Physiology & Mechanisms",
+    "brick": "Development of the Gastrointestinal System",
+    "order": 6,
+    "explanation": "The intraembryonic coelom seen between the somatic and splanchnic mesoderm layers becomes the body cavities; in the abdomen it forms the peritoneal cavity."
+  },
+  {
+    "id": "gidnd-144",
+    "imageRef": "gidnd-144_gi027_f06.png",
+    "label": "Septum transversum",
+    "category": "Physiology & Mechanisms",
+    "brick": "Development of the Gastrointestinal System",
+    "order": 6,
+    "explanation": "The septum transversum forms the central tendon of the diaphragm (and contributes to the ventral mesentery of the liver). Defective formation underlies congenital diaphragmatic hernia."
+  },
+  {
+    "id": "gidnd-145",
+    "imageRef": "gidnd-145_gi027_f07.png",
+    "label": "Recanalization",
+    "category": "Pathology",
+    "brick": "Development of the Gastrointestinal System",
+    "order": 6,
+    "explanation": "Early in development the endodermal epithelium proliferates and occludes the lumen; recanalization then restores patency. If recanalization fails entirely, the segment remains a solid cord, producing atresia; if it is incomplete, stenosis results."
+  },
+  {
+    "id": "gidnd-146",
+    "imageRef": "gidnd-146_gi027_f08.png",
+    "label": "Stenosis",
+    "category": "Pathology",
+    "brick": "Development of the Gastrointestinal System",
+    "order": 6,
+    "explanation": "Partial (incomplete) removal of the cells that had occluded the lumen leaves a narrowed but patent channel, i.e., stenosis. Complete failure of recanalization would instead produce atresia."
+  },
+  {
+    "id": "gidnd-147",
+    "imageRef": "gidnd-147_gi027_f10.png",
+    "label": "Stomach rotation",
+    "category": "Physiology & Mechanisms",
+    "brick": "Development of the Gastrointestinal System",
+    "order": 6,
+    "explanation": "Gastric rotation carries the right (originally right-sided) vagus posteriorly to form the posterior vagal trunk, while the left vagus becomes the anterior vagal trunk."
+  },
+  {
+    "id": "gidnd-148",
+    "imageRef": "gidnd-148_gi027_f11.png",
+    "label": "Duodenum development",
+    "category": "Physiology & Mechanisms",
+    "brick": "Development of the Gastrointestinal System",
+    "order": 6,
+    "explanation": "The duodenum straddles the foregut-midgut junction. The foregut portion is supplied by the celiac trunk and the midgut portion by the superior mesenteric artery."
+  },
+  {
+    "id": "gidnd-149",
+    "imageRef": "gidnd-149_gi027_f12.png",
+    "label": "Pancreatic buds",
+    "category": "Pathology",
+    "brick": "Development of the Gastrointestinal System",
+    "order": 6,
+    "explanation": "Abnormal migration/rotation of the ventral pancreatic bud can cause pancreatic tissue to form a ring around the second part of the duodenum (annular pancreas), potentially causing duodenal obstruction."
+  },
+  {
+    "id": "gidnd-150",
+    "imageRef": "gidnd-150_gi027_f13.png",
+    "label": "Midgut rotation",
+    "category": "Physiology & Mechanisms",
+    "brick": "Development of the Gastrointestinal System",
+    "order": 6,
+    "explanation": "The midgut loop rotates a total of 270 degrees counterclockwise (when viewed from the front) around the SMA axis before and during its return to the abdomen. Failure of this rotation causes malrotation and predisposes to volvulus."
+  },
+  {
+    "id": "gidnd-151",
+    "imageRef": "gidnd-151_gi028_f03.png",
+    "label": "Pyloric stenosis",
+    "category": "Lab & Diagnostics",
+    "brick": "Congenital Disorders of the Gastrointestinal Tract",
+    "order": 7,
+    "explanation": "Ultrasound is the confirmatory test for hypertrophic pyloric stenosis, revealing an enlarged pylorus with increased muscle wall thickness (roughly >3 mm) and elongated channel length compared with the thin, short normal pylorus."
+  },
+  {
+    "id": "gidnd-152",
+    "imageRef": "gidnd-152_gi028_f05.png",
+    "label": "Annular pancreas",
+    "category": "Gross Anatomy",
+    "brick": "Congenital Disorders of the Gastrointestinal Tract",
+    "order": 7,
+    "explanation": "The pancreas forms from ventral and dorsal buds. If the ventral bud rotates abnormally, it can partially or completely encircle the duodenum (annular pancreas), sometimes causing duodenal obstruction with bilious vomiting and a double-bubble appearance."
+  },
+  {
+    "id": "gidnd-153",
+    "imageRef": "gidnd-153_gi028_f07.png",
+    "label": "Midgut volvulus",
+    "category": "Gross Anatomy",
+    "brick": "Congenital Disorders of the Gastrointestinal Tract",
+    "order": 7,
+    "explanation": "When the midgut fails to complete its normal 270-degree counterclockwise rotation, the mesentery anchors over a very short base rather than a broad one. This narrow pedicle allows the bowel to twist on itself (volvulus), compromising the superior mesenteric vessels and risking necrosis of the entire small intestine."
+  },
+  {
+    "id": "gidnd-154",
+    "imageRef": "gidnd-154_gi028_f08.png",
+    "label": "Midgut volvulus",
+    "category": "Lab & Diagnostics",
+    "brick": "Congenital Disorders of the Gastrointestinal Tract",
+    "order": 7,
+    "explanation": "In malrotation the duodenum lacks a normal C-loop and does not cross the midline; when volvulus occurs the proximal jejunum shows a classic corkscrew pattern. An upper GI study is the confirmatory test in a stable infant with bilious vomiting."
+  },
+  {
+    "id": "gidnd-155",
+    "imageRef": "gidnd-155_gi028_f11.png",
+    "label": "Hirschsprung disease",
+    "category": "Pathology",
+    "brick": "Congenital Disorders of the Gastrointestinal Tract",
+    "order": 7,
+    "explanation": "In Hirschsprung disease, neural crest cells fail to migrate into the distal gut, leaving an aganglionic, tonically contracted segment (usually rectosigmoid). The narrowed aganglionic bowel cannot relax, so the normally innervated proximal colon dilates, creating the transition zone seen on contrast enema."
+  },
+  {
+    "id": "gidnd-156",
+    "imageRef": "gidnd-156_gi028_f13.png",
+    "label": "Anorectal malformations",
+    "category": "Gross Anatomy",
+    "brick": "Congenital Disorders of the Gastrointestinal Tract",
+    "order": 7,
+    "explanation": "The urorectal septum divides the cloaca into anorectal and urogenital portions. Abnormal development leaves fistulous connections between the rectum and the urethra, bladder, or vestibule (and, at the extreme, a persistent cloaca), as illustrated across these variants."
+  },
+  {
+    "id": "gidnd-157",
+    "imageRef": "gidnd-157_gi029_f01.png",
+    "label": "Periapical abscess",
+    "category": "Pathology",
+    "brick": "Oral Dysbiosis: Microflora and Clinical Pathologies",
+    "order": 8,
+    "explanation": "Dental caries are initiated by Streptococcus mutans, which ferments dietary sucrose into lactic acid and produces sticky glucans that demineralize enamel. Untreated caries progress through dentin into the pulp, causing pulp necrosis and eventually a periapical (dental) abscess, as depicted."
+  },
+  {
+    "id": "gidnd-158",
+    "imageRef": "gidnd-158_gi029_f05.png",
+    "label": "Oral thrush",
+    "category": "Pathology",
+    "brick": "Oral Dysbiosis: Microflora and Clinical Pathologies",
+    "order": 8,
+    "explanation": "Oral thrush (pseudomembranous candidiasis) is caused by Candida albicans and produces scrapable white plaques on the oral mucosa. It typically arises with immunosuppression, antibiotic use, or inhaled corticosteroid therapy. Scrapability distinguishes it from hairy leukoplakia."
+  },
+  {
+    "id": "gidnd-159",
+    "imageRef": "gidnd-159_gi029_f06.png",
+    "label": "Hairy leukoplakia",
+    "category": "Pathology",
+    "brick": "Oral Dysbiosis: Microflora and Clinical Pathologies",
+    "order": 8,
+    "explanation": "Hairy leukoplakia produces non-scrapable, corrugated white patches on the lateral tongue and results from Epstein-Barr virus reactivation, characteristically in immunocompromised (e.g., HIV) patients. Unlike thrush, it cannot be wiped off."
+  },
+  {
+    "id": "gidnd-160",
+    "imageRef": "gidnd-160_gi029_f07.png",
+    "label": "Herpetic gingivostomatitis",
+    "category": "Pathology",
+    "brick": "Oral Dysbiosis: Microflora and Clinical Pathologies",
+    "order": 8,
+    "explanation": "Primary herpetic gingivostomatitis is caused by HSV-1 and typically presents in children 6 months to 5 years with painful oral vesicles that ulcerate and resolve within 1-2 weeks. A Tzanck smear may show multinucleated giant cells, though PCR is now preferred."
+  },
+  {
+    "id": "gidnd-161",
+    "imageRef": "gidnd-161_gi030_f02.png",
+    "label": "Xerostomia",
+    "category": "Pathology",
+    "brick": "Sjogren Syndrome",
+    "order": 9,
+    "explanation": "Lymphocytic destruction of salivary gland acini reduces saliva output (xerostomia), leaving the mucosa dry and fissured and predisposing to candidal overgrowth and angular cheilitis."
+  },
+  {
+    "id": "gidnd-162",
+    "imageRef": "gidnd-162_gi030_f04.png",
+    "label": "Lymphocytic sialadenitis",
+    "category": "Histology & Cell Biology",
+    "brick": "Sjogren Syndrome",
+    "order": 9,
+    "explanation": "The histologic hallmark of Sjogren syndrome is focal lymphocytic sialadenitis, in which periductal/periacinar aggregates are composed predominantly of CD4+ T cells (with B cells), quantified as a focus score on labial gland biopsy."
+  }
+]
